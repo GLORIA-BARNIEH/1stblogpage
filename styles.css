@@ -1,0 +1,38 @@
+
+
+
+.blog-post-card{
+  background-color:white;
+  
+  width:100%;
+  text-align:center;
+}
+
+
+.post-content{
+padding:0 0 0 0;
+}
+.post-title{
+  color:orange;
+  margin:10px 0;
+  display:inline;
+}
+.post-excerpt{
+  color:green;
+  margin:10px o 15px
+}
+.read-more {
+  color: white; /* Text color */
+  background-color: #007BFF; /* Button color */
+  margin: 5px 0;
+  padding: 8px 15px;
+  border-radius: 5px;
+  display: inline-block;
+  text-decoration: none; /* Removes underline */
+  transition: background-color 0.3s ease;
+}
+
+/* Hover Effect */
+.read-more:hover {
+  background-color: #0056b3;
+}
